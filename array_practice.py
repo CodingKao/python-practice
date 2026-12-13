@@ -25,23 +25,52 @@ print(total)
 # Exercise 3: Find Min/Max of array
 array3 = [0, 3, 2, 4, 1, 7]
 
-min = array3[0]
-max = array3[0]
+smallest = array3[0]
+largest = array3[0]
 
 
 for num in array3:
     # Find max
-    if num > max:
-        max = num
+    if num > largest:
+        largest = num
 
     # Find min
-    if num < min:
-        min = num
+    if num < smallest:
+        smallest = num
 
-print("Maximum:", max)
-print("Minimum:", min)
+print("Maximum:", largest)
+print("Minimum:", smallest)
 
 # Exercise 3: Find Mean, Median, Mode
+array4 = [1, 4, 5, 8, 10, 8, 4]
+
+total4 = 0
+count4 = 0
+
+# Mean
+for num in array4:
+    total4 += num
+    count4 += 1
+
+mean = total4 / count4
+
+print("Mean:", mean)
+
+# Median
+sorted_array = sorted(array4)
+median = sorted_array[len(sorted_array) // 2]
+
+print("Median:", median)
+
+# Mode
+freq= {}
+for num in array4:
+    freq[num] = freq.get(num, 0) + 1
+
+mode = max(freq, key=freq.get)
+
+print("Mode:", mode)
+
 
 # Exercise 4: Counting Even/Odd
 
