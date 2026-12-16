@@ -62,6 +62,22 @@ median = sorted_array[len(sorted_array) // 2]
 
 print("Median:", median)
 
+# Median of a list
+list = [0, 2, 4, 5, 10, 8, 2, 7, 5, 2]
+
+sorted_list = sorted(list)
+count = len(sorted_list)
+print("Count:", count)
+middle = count // 2
+
+if count % 2 == 1:
+    median2 = sorted_list[middle]
+else: 
+    median2 = (sorted_list[middle - 1] + sorted_list[middle]) / 2
+
+print(sorted_list)
+print("Median:", median2)
+
 # Mode
 freq= {}
 for num in array4:
