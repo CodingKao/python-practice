@@ -79,8 +79,9 @@ print(sorted_list)
 print("Median:", median2)
 
 # Mode
+array5 = [1,5,6,3,3,4,2,8,7,10]
 freq= {}
-for num in array4:
+for num in array5:
     freq[num] = freq.get(num, 0) + 1
 
 mode = max(freq, key=freq.get)
