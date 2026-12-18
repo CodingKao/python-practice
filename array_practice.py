@@ -79,8 +79,9 @@ print(sorted_list)
 print("Median:", median2)
 
 # Mode
+array5 = [1,5,6,3,3,4,2,8,7,10]
 freq= {}
-for num in array4:
+for num in array5:
     freq[num] = freq.get(num, 0) + 1
 
 mode = max(freq, key=freq.get)
@@ -89,6 +90,18 @@ print("Mode:", mode)
 
 
 # Exercise 4: Counting Even/Odd
+array6 = [2, 3, 5, 6, 2, 6, 8, 12]
+
+even = 0
+odd = 0
+
+for num in array6:
+    if num % 2 == 0:
+        even += 1
+    else:
+        odd += 1
+print("Even:", even)
+print("Odd:", odd)
 
 # Exercise 5: Frequency Counting/Duplicates
 
