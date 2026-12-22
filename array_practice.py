@@ -104,6 +104,13 @@ print("Even:", even)
 print("Odd:", odd)
 
 # Exercise 5: Frequency Counting/Duplicates
+array7 = [1, 3, 3, 3, 4, 4, 5]
+
+freq7 = {}
+for num in array7:
+    freq7[num] = freq7.get(num, 0) + 1
+
+print("Frequency:", freq7)
 
 # Exercise 6: Reverse Array
 
