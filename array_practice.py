@@ -113,6 +113,11 @@ for num in array7:
 print("Frequency:", freq7)
 
 # Exercise 6: Reverse Array
+array8 = [1, 2, 3, 4, 5]
+reversed_array = array8[::-1]
+
+print("Reversed Array:", reversed_array)    
+
 
 # Exercise 6: Two Pointers
 
