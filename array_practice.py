@@ -120,6 +120,15 @@ print("Reversed Array:", reversed_array)
 
 
 # Exercise 6: Two Pointers
+array9 = [1, 2, 3, 4, 5]
+left = 0
+right = len(array9) - 1
+
+while left < right:
+    array9[left], array9[right] = array9[right], array9[left]
+    left += 1
+    right -= 1
+print("Reversed Array:", array9)
 
 # Exercise : Frequencey Map
 
