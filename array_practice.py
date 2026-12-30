@@ -130,7 +130,41 @@ while left < right:
     right -= 1
 print("Reversed Array:", array9)
 
+# Exercise 6a: Two Pointers Exercise
+invoices = [85, 120, 200, 275, 340, 410]
+deposit = 475
+
+left = 0
+right = len(invoices) - 1
+found = False
+
+while left < right:
+    total = invoices[left] + invoices[right]
+
+    if total == deposit:
+        print("Invoices that match the deposit:", invoices[left], "and", invoices[right])
+        found = True
+        break
+    elif total < deposit:
+        left += 1
+    else:
+        right -= 1
+
+if not found:
+    print("No pair matches the deposit")
+
 # Exercise : Frequencey Map
+array10 = [2, 5, 3, 2, 6, 7, 10]
+freq10 = {}
+
+for num in array10:
+    freq10[num] = freq10.get(num, 0) + 1
+
+print("Frequency:", freq10)
+
+for key, count in freq10.items():
+    print(key, ":", count)
+
 
 # Exercise : 2nd largest, 2nd smallest
 
