@@ -167,6 +167,12 @@ for key, count in freq10.items():
 
 
 # Exercise : 2nd largest, 2nd smallest
+array11 = [-5, 6, 2, 7, -2, 0, 10]
+sorted_array11 = sorted(array11)
+
+print("2nd largest:", sorted_array11[-2])
+print("2nd smallest:", sorted_array11[1])
+
 
 # Exercise 7: Sliding Window
 
